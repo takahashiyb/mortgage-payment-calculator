@@ -25,7 +25,7 @@ export const useFormStore = defineStore('form', {
         return this.formatWithCommas(this.calculateTotalRepayment().toFixed(2))
       }
       if (this.mortgageType.value === 'interest') {
-        return formatWithCommas(this.calculateTotalInterest().toFixed(2))
+        return this.formatWithCommas(this.calculateTotalInterest().toFixed(2))
       }
     },
   },
