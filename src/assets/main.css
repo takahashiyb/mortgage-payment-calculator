@@ -1,0 +1,149 @@
+/* ------------------- */
+/* Reset               */
+/* ------------------- */
+
+/* https://piccalil.li/blog/a-modern-css-reset/ */
+
+/* Box sizing */
+*,
+*::before,
+*::after {
+  margin: 0px;
+  padding: 0px;
+  word-wrap: break-word;
+  box-sizing: border-box;
+}
+
+/* Reset margins */
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+p,
+figure,
+picture {
+  margin: 0;
+}
+
+/* set up the body */
+body {
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+/* make images easier to work with */
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* make form elements easier to work with */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* remove animations for people who've turned them off */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Font setting template */
+
+html {
+  font-size: 16px;
+  font-family: 'Plus Jakarta Sans';
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url(/assets/fonts/PlusJakartaSans-VariableFont_wght.ttf);
+}
+
+/* Variables */
+
+:root {
+  /* color */
+  --lime-color: 61deg, 70%, 52%;
+  --slate-900-color: 202deg, 55%, 16%;
+  --slate-700-color: 200deg, 24%, 40%;
+  --slate-500-color: 200deg, 26%, 54%;
+  --slate-300-color: 203deg, 41%, 72%;
+  --slate-100-color: 202deg, 86%, 94%;
+  --white-color: 0deg, 100%, 100%;
+  --red-color: 4deg, 69%, 50%;
+
+  /* font */
+  --font-weight-b: 700;
+  --font-weight-m: 500;
+
+  --preset-letter-space-minus-1: -0.0625em;
+  --preset-letter-space-0: -0.0625em;
+
+  --font-preset-1: var(--font-weight-b) 3.5rem/1.25 'Plus Jakarta Sans';
+
+  --font-preset-2: var(--font-weight-b) 1.5rem/1.25 'Plus Jakarta Sans';
+
+  --font-preset-3: var(--font-weight-b) 1.125rem/1.25 'Plus Jakarta Sans';
+
+  --font-preset-4: var(--font-weight-m) 1rem/1.5 'Plus Jakarta Sans';
+
+  --font-preset-5: var(--font-weight-m) 0.875rem/1.5 'Plus Jakarta Sans';
+
+  /* spacing */
+
+  --default-spacing-color: var(--slate-100-color);
+
+  --spacing-500: 2.5em;
+  --spacing-400: 2em;
+  --spacing-300: 1.5em;
+  --spacing-200: 1em;
+  --spacing-150: 0.75em;
+  --spacing-100: 0.5em;
+}
+
+/* body */
+
+body {
+  background-color: hsl(var(--slate-100-color));
+}
+
+@media (min-width: 62.5em) {
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* Frontend Mentor Footer */
+.attribution {
+  display: none;
+  font-size: 11px;
+  text-align: center;
+  position: fixed;
+  bottom: 25px;
+  left: 50%;
+  translate: -50%;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+@media (min-width: 62.5em) {
+  .attribution {
+    display: block;
+  }
+}

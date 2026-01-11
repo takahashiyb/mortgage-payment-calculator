@@ -1,0 +1,144 @@
+[
+  {
+    "category": "colors",
+    "groups": [
+      {
+        "group": "Lime",
+        "list": [
+          {
+            "name": "Lime",
+            "hex": "#D8DB2F",
+            "rgb": "216, 219, 47",
+            "hsl": "61°, 70%, 52%",
+            "variable": "--lime-color"
+          }
+        ]
+      },
+      {
+        "group": "Slate",
+        "list": [
+          {
+            "name": "Slate-900",
+            "hex": "#133041",
+            "rgb": "19, 48, 65",
+            "hsl": "202°, 55%, 16%",
+            "variable": "--slate-900-color"
+          },
+          {
+            "name": "Slate-700",
+            "hex": "#4E6E7E",
+            "rgb": "78, 110, 126",
+            "hsl": "200°, 24%, 40%",
+            "variable": "--slate-700-color"
+          },
+          {
+            "name": "Slate-500",
+            "hex": "#6B94A8",
+            "rgb": "107, 148, 168",
+            "hsl": "200°, 26%, 54%",
+            "variable": "--slate-050-color"
+          },
+          {
+            "name": "Slate-300",
+            "hex": "#9ABED5",
+            "rgb": "154, 190, 213",
+            "hsl": "203°, 41%, 72%",
+            "variable": "--slate-300-color"
+          },
+          {
+            "name": "Slate-100",
+            "hex": "#E4F4FD",
+            "rgb": "228, 244, 253",
+            "hsl": "202°, 86%, 94%",
+            "variable": "--slate-100-color"
+          }
+        ]
+      },
+      {
+        "group": "White",
+        "list": [
+          {
+            "name": "white",
+            "hex": "#FFFFFF",
+            "rgb": "255, 255, 255",
+            "hsl": "0°, 100%, 100%",
+            "variable": "--white-color"
+          }
+        ]
+      },
+      {
+        "group": "Red",
+        "list": [
+          {
+            "name": "Red",
+            "hex": "#D73328",
+            "rgb": "215, 51, 40",
+            "hsl": "4°, 69%, 50%",
+            "variable": "--red-color"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Typography",
+    "groups": [
+      {
+        "name": "Text Preset 1",
+        "font-family": "Plus Jakarta Sans Bold",
+        "font-size": "56px",
+        "line-height": "125%",
+        "letter-spacing": "-1px",
+        "sample-text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "variable": "--font-preset-1"
+      },
+      {
+        "name": "Text Preset 2",
+        "font-family": "Plus Jakarta Sans Bold",
+        "font-size": "24px",
+        "line-height": "125%",
+        "letter-spacing": "-1px",
+        "sample-text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.",
+        "variable": "--font-preset-2"
+      },
+      {
+        "name": "Text Preset 3",
+        "font-family": "Plus Jakarta Sans Bold",
+        "font-size": "18px",
+        "line-height": "125%",
+        "letter-spacing": "-1px",
+        "sample-text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod  tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim  veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea  commodo consequat.",
+        "variable": "--font-preset-3"
+      },
+      {
+        "name": "Text Preset 4",
+        "font-family": "Plus Jakarta Sans Medium",
+        "font-size": "16px",
+        "line-height": "150%",
+        "letter-spacing": "0px",
+        "sample-text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod  tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim  veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea  commodo consequat.",
+        "variable": "--font-preset-4"
+      },
+      {
+        "name": "Text Preset 5",
+        "font-family": "Plus Jakarta Sans Medium",
+        "font-size": "14px",
+        "line-height": "150%",
+        "letter-spacing": "0px",
+        "sample-text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod  tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim  veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea  commodo consequat. Duis aute irure dolor in reprehenderit in voluptate  velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint  occaecat cupidatat non proident, sunt in culpa qui officia deserunt  mollit anim id est laborum.",
+        "variable": "--font-preset-5"
+      }
+    ]
+  },
+  {
+    "category": "Spacing",
+    "groups": [
+      { "name": "spacing-500", "pixels": "40px", "variable": "--spacing-500" },
+      { "name": "spacing-400", "pixels": "32px", "variable": "--spacing-400" },
+      { "name": "spacing-300", "pixels": "24px", "variable": "--spacing-300" },
+      { "name": "spacing-200", "pixels": "16px", "variable": "--spacing-200" },
+      { "name": "spacing-150", "pixels": "12px", "variable": "--spacing-150" },
+      { "name": "spacing-100", "pixels": "8px", "variable": "--spacing-100" }
+    ]
+  }
+]
